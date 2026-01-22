@@ -1,0 +1,5 @@
+{
+  "name": "MCP Demo",
+  "version": "1.0",
+  "features": ["tools", "resources", "prompts"]
+}

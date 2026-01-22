@@ -1,0 +1,11 @@
+# MCP Learning Project Dependencies
+# Install with: pip install -r requirements.txt
+
+# Official MCP Python SDK
+mcp>=1.0.0
+
+# HTTP client for testing HTTP transport
+httpx>=0.25.0
+
+# For creating type-safe data structures (dependency of MCP SDK)
+pydantic>=2.0.0

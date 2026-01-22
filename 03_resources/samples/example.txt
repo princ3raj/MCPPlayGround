@@ -1,0 +1,3 @@
+Hello from MCP!
+This is a sample text file.
+Resources let AI read this data.
